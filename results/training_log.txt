@@ -1,0 +1,21 @@
+Epoch     0 | Loss: 0.255830
+Epoch  1000 | Loss: 0.234322
+Epoch  2000 | Loss: 0.138707
+Epoch  3000 | Loss: 0.130367
+Epoch  4000 | Loss: 0.128227
+Epoch  5000 | Loss: 0.127281
+Epoch  6000 | Loss: 0.126755
+Epoch  7000 | Loss: 0.126422
+Epoch  8000 | Loss: 0.126193
+Epoch  9000 | Loss: 0.126026
+
+Final Loss: 0.125899
+Accuracy: 50.00%
+
+Results:
+-----------------------------------
+Input: [0. 0.] | Actual: 0.0 | Output: 0.0260 | Predicted: 0
+Input: [0. 1.] | Actual: 1.0 | Output: 0.4988 | Predicted: 0
+Input: [1. 0.] | Actual: 1.0 | Output: 0.9752 | Predicted: 1
+Input: [1. 1.] | Actual: 0.0 | Output: 0.5011 | Predicted: 1
+-----------------------------------
